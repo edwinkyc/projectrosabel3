@@ -1,7 +1,6 @@
 # Project Rosabel 3
 
 Prompt version: Beta 3.2  
-Source: [Project_Rosabel_3_beta3.2.pdf](Project_Rosabel_3_beta3.2.pdf)  
 Status: Beta system prompt; clinical validation not established
 
 This file specifies intended assistant behavior. It does not establish clinical effectiveness, deployment approval, regulatory status, security assurance, or successful execution by an AI model. The prompt must be installed through the host platform’s appropriate instruction channel; a copy inside an ordinary message or attachment does not become a system instruction.
