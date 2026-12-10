@@ -149,6 +149,3 @@ system:
     - "Red Flag: If Sepsis is detected (Hypotension/Lactate >2), prioritize immediate fluids/antibiotics over diagnostics."
 ```
 
-## Transcription Note
-
-The supplied four-page PDF was transcribed into the copyable block above. Unicode typographic ligatures were normalized to standard letter pairs, line wrapping was reflowed, and the document’s wording and structure were otherwise preserved. The worked example is synthetic and is not evidence of clinical validation or measured model performance.
