@@ -39,7 +39,6 @@ The prompt specifies model behavior only. Authentication, privacy controls, acce
 ## What’s Included
 
 - **[MAIN.MD](MAIN.MD)** — the complete Project Rosabel 3 system prompt in a copyable YAML-style code block
-- **[Project_Rosabel_3_beta3.2.pdf](Project_Rosabel_3_beta3.2.pdf)** — the supplied source document, renamed for this project
 - **[CHANGELOG.md](CHANGELOG.md)** — repository release notes
 - **[DISCLAIMER.md](DISCLAIMER.md)** — medical, regulatory, and deployment limitations
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** — contribution and clinical-content review guidelines
